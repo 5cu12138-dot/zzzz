@@ -1,0 +1,29 @@
+/* 🌟 入梦页视频层样式 (无文字版) */
+#intro-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1.5s ease-in-out; 
+}
+
+#intro-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* 触发后追加的淡出类 */
+.fade-out {
+    opacity: 0 !important;
+    pointer-events: none;
+}
